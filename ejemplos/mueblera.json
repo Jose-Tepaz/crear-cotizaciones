@@ -1,0 +1,24 @@
+{
+  "numero": "COT-001",
+  "vigencia_dias": 15,
+  "moneda": "$",
+  "formato_numero": "1,234.56",
+  "color": "#5A3E2B",
+  "emisor": {"nombre": "Muebles Ejemplo", "datos": ["ventas@ejemplo.com", "Tel. 0000-0000"]},
+  "cliente": {"nombre": "Laura Pérez", "datos": ["Cocina, casa habitación"]},
+  "titulo": "Cocina integral",
+  "introduccion": "Gracias por tu interés. Esta es la propuesta para tu cocina según las medidas que nos compartiste.",
+  "items": [
+    {"descripcion": "Gabinete inferior", "detalle": "MDF con acabado melamina, color a elegir", "cantidad": 3, "unidad": "ml", "precio_unitario": 120},
+    {"descripcion": "Instalación", "cantidad": 1, "precio_unitario": 80, "descuento_pct": 10}
+  ],
+  "opcionales": [{"descripcion": "Herrajes de cierre suave", "cantidad": 6, "unidad": "pza", "precio_unitario": 5}],
+  "impuestos": [{"nombre": "IVA", "pct": 16}],
+  "precios_incluyen_impuestos": false,
+  "anticipo_pct": 50,
+  "condiciones": {
+    "Tiempo de entrega": "15 días hábiles a partir del anticipo.",
+    "No incluye": "Electrodomésticos, plomería ni instalación eléctrica.",
+    "Garantía": "6 meses en herrajes y mano de obra."
+  }
+}
